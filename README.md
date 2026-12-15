@@ -6,6 +6,10 @@
 <img src="https://img.shields.io/badge/EPITA-Paris-14213D?style=flat-square" alt="EPITA Paris">
 </p>
 
+<p align="center">
+  <a href="#featured-projects">Featured projects</a> · <a href="#technical-toolkit">Technical toolkit</a> · <a href="#connect">Connect</a>
+</p>
+
 ## About me
 
 I am pursuing an MSc in Computer Science, specializing in Data Science and Analytics at EPITA, Paris. My previous industry experience at RMSI includes geospatial data quality, software testing and automation.
