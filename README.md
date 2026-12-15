@@ -43,6 +43,8 @@ I am interested in transforming raw data into actionable business insights and b
 
 ## GitHub activity
 
+[Pull requests](https://github.com/search?q=author%3Ashyamaldeepak+is%3Apr&type=pullrequests) · [Issues](https://github.com/search?q=author%3Ashyamaldeepak+is%3Aissue&type=issues)
+
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=shyamaldeepak&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics">
 </p>
