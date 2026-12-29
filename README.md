@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Shyamal Deepak Vempadapu</h1>
-<h3 align="center">Data Analyst | Data Engineer | MSc Data Science & Analytics</h3>
+<h3 align="center">Freelancer | Data Analyst | Data Engineer | MSc Data Science & Analytics</h3>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/shyamaldeepak/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
